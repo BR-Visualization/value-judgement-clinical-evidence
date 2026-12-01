@@ -2,8 +2,8 @@
 
 A named numeric vector of stakeholder-elicited weights for each
 criterion in the
-[`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md) example
-dataset. Weights sum to 1.
+[`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md)
+example dataset. Weights sum to 1.
 
 ## Usage
 
@@ -41,6 +41,6 @@ Example criterion weights for MCDA scoring
 
 ## See also
 
-[`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md),
-[`clinical_scales`](https://pkgdown.r-lib.org/reference/clinical_scales.md),
-[`create_mcda_barplot_comparison`](https://pkgdown.r-lib.org/reference/create_mcda_barplot_comparison.md)
+[`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md),
+[`clinical_scales`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/clinical_scales.md),
+[`create_mcda_barplot_comparison`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_barplot_comparison.md)

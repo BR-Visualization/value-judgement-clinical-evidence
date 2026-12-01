@@ -30,7 +30,7 @@ create_forest_dot_plot(
 - data:
 
   A data frame prepared using
-  [`prepare_forest_dot_data()`](https://pkgdown.r-lib.org/reference/prepare_forest_dot_data.md)
+  [`prepare_forest_dot_data()`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/prepare_forest_dot_data.md)
   or with matching structure.
 
 - outcomes_with_thresholds:

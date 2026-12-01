@@ -5,7 +5,7 @@ criterion to the total weighted benefit-risk score. Each bar segment
 represents one criterion's weighted contribution, stacked to show how
 they build up to the total score. This function reuses the calculation
 logic from
-[`create_mcda_walkthrough`](https://pkgdown.r-lib.org/reference/create_mcda_walkthrough.md)
+[`create_mcda_walkthrough`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_walkthrough.md)
 to ensure consistency.
 
 ## Usage
@@ -35,8 +35,8 @@ create_mcda_waterfall(
   columns. Required parameter - must be provided. Each row should
   contain raw values for a treatment on their original measurement
   scales. See
-  [`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md) for
-  example format.
+  [`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md)
+  for example format.
 
 - study:
 

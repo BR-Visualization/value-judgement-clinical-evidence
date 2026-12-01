@@ -52,17 +52,17 @@ each treatment within each study. Each unique treatment comparison from
 the effects_table is assigned a Study identifier, and both the active
 treatment and its comparator are included as separate rows. The MCDA
 visualization functions (e.g.,
-[`create_mcda_barplot_comparison`](https://pkgdown.r-lib.org/reference/create_mcda_barplot_comparison.md),
-[`create_mcda_walkthrough`](https://pkgdown.r-lib.org/reference/create_mcda_walkthrough.md),
-[`create_mcda_waterfall`](https://pkgdown.r-lib.org/reference/create_mcda_waterfall.md))
+[`create_mcda_barplot_comparison`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_barplot_comparison.md),
+[`create_mcda_walkthrough`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_walkthrough.md),
+[`create_mcda_waterfall`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_waterfall.md))
 will calculate treatment differences from the comparator and normalize
 values using clinical scales.
 
 ## See also
 
-[`create_mcda_barplot_comparison`](https://pkgdown.r-lib.org/reference/create_mcda_barplot_comparison.md),
-[`create_mcda_walkthrough`](https://pkgdown.r-lib.org/reference/create_mcda_walkthrough.md),
-[`create_mcda_waterfall`](https://pkgdown.r-lib.org/reference/create_mcda_waterfall.md)
+[`create_mcda_barplot_comparison`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_barplot_comparison.md),
+[`create_mcda_walkthrough`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_walkthrough.md),
+[`create_mcda_waterfall`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_waterfall.md)
 
 ## Examples
 

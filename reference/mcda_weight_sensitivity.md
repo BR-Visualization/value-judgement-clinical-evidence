@@ -42,7 +42,8 @@ mcda_weight_sensitivity(
   contain raw values for a treatment on their original measurement
   scales. Other columns are ignored, except Study when `comparator_name`
   is given. Treatment names must be unique (excluding comparator rows).
-  See [`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md)
+  See
+  [`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md)
   for example format.
 
 - weights:
@@ -122,9 +123,9 @@ preferred-treatment regions are attached as the attributes
 
 With `comparator_name`, each treatment is instead scored by its
 difference from the comparator in the same study (as in
-[`create_mcda_waterfall`](https://pkgdown.r-lib.org/reference/create_mcda_waterfall.md)
+[`create_mcda_waterfall`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_waterfall.md)
 and
-[`mcda_tornado`](https://pkgdown.r-lib.org/reference/mcda_tornado.md)).
+[`mcda_tornado`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_tornado.md)).
 The differences are also linear in the weight, so lines, crossovers and
 shading work in the same way.
 

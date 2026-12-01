@@ -10,12 +10,12 @@ effect analysis.
 
 #### ✨ New Features
 
-- [`prepare_forest_dot_data()`](https://pkgdown.r-lib.org/reference/prepare_forest_dot_data.md):
+- [`prepare_forest_dot_data()`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/prepare_forest_dot_data.md):
   Prepares treatment effect data for plotting.
   - Supports continuous and binary outcomes
   - Computes direction-aware differences and confidence intervals
   - Handles both precalculated and raw input formats
-- [`create_forest_dot_plot()`](https://pkgdown.r-lib.org/reference/create_forest_dot_plot.md):
+- [`create_forest_dot_plot()`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_forest_dot_plot.md):
   Generates a combined dot and forest plot.
   - Shows comparative treatment effects with CI bars
   - Visualizes thresholds for clinical relevance

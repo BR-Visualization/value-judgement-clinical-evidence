@@ -11,7 +11,8 @@ divergent_stacked_barchart(
   favcat,
   unfavcat,
   ylabel = "Visit",
-  base_font_size = 9
+  base_font_size = 9,
+  fav_side = c("right", "left")
 )
 ```
 
@@ -51,6 +52,13 @@ divergent_stacked_barchart(
 
   Numeric; base font size in points for all text elements in the plot
   (default: 9).
+
+- fav_side:
+
+  `character` side of the zero line on which the favorable categories
+  are drawn: `"right"` (default) or `"left"`. The unfavorable categories
+  are drawn on the other side. Within each side, the last category
+  listed in `favcat` or `unfavcat` is placed next to zero.
 
 ## Value
 

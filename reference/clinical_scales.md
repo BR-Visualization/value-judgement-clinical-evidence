@@ -2,9 +2,9 @@
 
 A named list of clinical reference levels used to normalize each
 criterion in the
-[`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md) example
-dataset. Each element specifies the minimum value, maximum value, and
-direction of benefit for the corresponding criterion.
+[`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md)
+example dataset. Each element specifies the minimum value, maximum
+value, and direction of benefit for the corresponding criterion.
 
 ## Usage
 
@@ -42,6 +42,6 @@ Example clinical scales for MCDA normalization
 
 ## See also
 
-[`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md),
-[`weights`](https://pkgdown.r-lib.org/reference/weights.md),
-[`create_mcda_barplot_comparison`](https://pkgdown.r-lib.org/reference/create_mcda_barplot_comparison.md)
+[`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md),
+[`weights`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/weights.md),
+[`create_mcda_barplot_comparison`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_barplot_comparison.md)

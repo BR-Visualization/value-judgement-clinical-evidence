@@ -10,13 +10,13 @@ library(valueJudgementCE)
 This package provides three MCDA visualization functions that implement
 **clinical threshold-based normalization**:
 
-1.  **[`create_mcda_barplot_comparison()`](https://pkgdown.r-lib.org/reference/create_mcda_barplot_comparison.md)**:
+1.  **[`create_mcda_barplot_comparison()`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_barplot_comparison.md)**:
     Shows normalized values for Placebo and Drug side-by-side with their
     difference
-2.  **[`create_mcda_walkthrough()`](https://pkgdown.r-lib.org/reference/create_mcda_walkthrough.md)**:
+2.  **[`create_mcda_walkthrough()`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_walkthrough.md)**:
     Shows the complete MCDA calculation from normalized differences
     through weighted scores
-3.  **[`create_mcda_waterfall()`](https://pkgdown.r-lib.org/reference/create_mcda_waterfall.md)**:
+3.  **[`create_mcda_waterfall()`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/create_mcda_waterfall.md)**:
     Shows cumulative contribution of each criterion to the total
     benefit-risk score
 

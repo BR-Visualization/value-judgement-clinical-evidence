@@ -70,5 +70,5 @@ advice.
 
 Please note that the valueJudgementCE project is released with a
 [Contributor Code of
-Conduct](https://pkgdown.r-lib.org/CODE_OF_CONDUCT.md). By contributing
-to this project you agree to abide by its terms.
+Conduct](https://br-visualization.github.io/value-judgement-clinical-evidence/CODE_OF_CONDUCT.md).
+By contributing to this project you agree to abide by its terms.

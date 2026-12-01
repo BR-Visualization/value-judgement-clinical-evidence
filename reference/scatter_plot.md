@@ -14,7 +14,8 @@ scatter_plot(
   ellipse_level = 0.95,
   marginal_type = "densigram",
   fig_colors = colfun()$fig11_colors,
-  base_font_size = 9
+  base_font_size = 9,
+  style = c("classic", "publication")
 )
 ```
 
@@ -71,6 +72,15 @@ scatter_plot(
 
   Numeric; base font size in points for all text elements in the plot
   (default: 9).
+
+- style:
+
+  Either `"classic"` (default) or `"publication"`. The publication style
+  labels the axes as Active minus Comparator differences, uses
+  MAB\\\_0\\, MAR\\\_{max}\\ and \\\mu = 1\\ labels, reports the
+  proportion of patients in the acceptance region and the correlation
+  coefficient, and adds a key for the mean, the data ellipse and the
+  acceptance region below the plot.
 
 ## Value
 

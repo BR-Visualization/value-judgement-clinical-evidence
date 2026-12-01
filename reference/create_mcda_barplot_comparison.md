@@ -27,8 +27,8 @@ create_mcda_barplot_comparison(
   columns. Required parameter - must be provided. Each row should
   contain raw values for a treatment on their original measurement
   scales. See
-  [`mcda_data`](https://pkgdown.r-lib.org/reference/mcda_data.md) for
-  example format.
+  [`mcda_data`](https://br-visualization.github.io/value-judgement-clinical-evidence/reference/mcda_data.md)
+  for example format.
 
 - study:
 
